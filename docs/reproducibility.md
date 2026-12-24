@@ -422,7 +422,7 @@ python -B examples/plot_architecture.py
 | Repeated CSV hash comparison | 30 comparisons passed |
 | Visualization format and resolution | Passed |
 | Fresh independent environment | Passed (macOS arm64) |
-| Cross-platform CI | Pending |
+| Cross-platform CI | Passed (GitHub Actions, Ubuntu) |
 
 검증 상태는 실제 실행 결과에 따라 갱신한다.
 
@@ -457,6 +457,24 @@ SHA-256 해시가 모두 일치하였다.
 본 검증은 동일한 물리적 컴퓨터에서 수행하였다.
 다른 운영체제 및 독립적인 제3자에 의한 재현성은
 별도의 검증 대상으로 남겨둔다.
+
+## 11.2 GitHub Actions Verification
+
+GitHub Actions의 Ubuntu 실행 환경에서 다음 검증을 완료하였다.
+
+- Python 3.12 및 명시된 라이브러리 설치
+- 의존성 일관성 및 패키지 import 검사
+- 128개 자동화 테스트
+- 전체 연구 파이프라인 반복 실행
+- 30건의 SHA-256 해시 비교
+- 시각 자료 6개 재생성
+- CSV 구조 및 이미지 무결성 검사
+
+macOS와 Linux 환경에서 각각 연구 파이프라인의
+실행 가능성과 환경 내 재현성을 확인하였다.
+
+운영체제 간 산출물의 바이트 단위 동일성 및
+독립적인 제3자에 의한 재현성은 검증 범위에 포함하지 않는다.
 
 ## 12. Reproducibility Limitations
 

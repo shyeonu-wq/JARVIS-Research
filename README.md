@@ -1,5 +1,7 @@
 # JARVIS Research
 
+[![JARVIS Research CI](https://github.com/shyeonu-wq/JARVIS-Research/actions/workflows/ci.yml/badge.svg)](https://github.com/shyeonu-wq/JARVIS-Research/actions/workflows/ci.yml)
+
 ### A Reproducible Quantitative Research Framework for Equity Markets
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB)
