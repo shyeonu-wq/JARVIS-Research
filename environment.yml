@@ -1,0 +1,9 @@
+name: jarvis-research
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - llvm-openmp
+  - pip
+  - pip:
+      - -r requirements.txt

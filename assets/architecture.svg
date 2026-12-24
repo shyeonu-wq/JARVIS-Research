@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="940" viewBox="0 0 1000 940">
+<rect width="1000" height="940" rx="16" fill="#F8FAFC"/>
+<text x="500" y="48" font-family="Arial, sans-serif" font-size="32" fill="#0F172A" font-weight="bold" text-anchor="middle">JARVIS RESEARCH</text>
+<text x="500" y="78" font-family="Arial, sans-serif" font-size="19" fill="#64748B" font-weight="normal" text-anchor="middle">Quantitative Research Framework</text>
+<text x="500" y="112" font-family="Arial, sans-serif" font-size="15" fill="#64748B" font-weight="bold" text-anchor="middle">01 / SYNTHETIC DATA GENERATION</text>
+<rect x="50" y="130" width="290" height="76" rx="10" fill="#E2E8F0" stroke="#CBD5E1"/>
+<text x="195" y="159" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">Market Data</text>
+<text x="195" y="184" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Synthetic OHLCV</text>
+<path d="M195 206 V224 H500" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="355" y="130" width="290" height="76" rx="10" fill="#E2E8F0" stroke="#CBD5E1"/>
+<text x="500" y="159" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">Financial Data</text>
+<text x="500" y="184" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Quarterly / YTD</text>
+<path d="M500 206 V224 H500" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="660" y="130" width="290" height="76" rx="10" fill="#E2E8F0" stroke="#CBD5E1"/>
+<text x="805" y="159" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">Macro Data</text>
+<text x="805" y="184" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Synthetic vintages</text>
+<path d="M805 206 V224 H500" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<path d="M500 224 V244 m-5 -7 l5 7 l5 -7" fill="none" stroke="#64748B" stroke-width="2"/>
+<rect x="120" y="244" width="760" height="72" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="500" y="272" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">02 / Point-in-Time Alignment</text>
+<text x="500" y="297" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Financial filing dates and macro vintage availability</text>
+<path d="M500 316 V338 m-5 -7 l5 7 l5 -7" fill="none" stroke="#64748B" stroke-width="2"/>
+<rect x="120" y="338" width="760" height="72" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="500" y="366" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">03 / Feature Engineering</text>
+<text x="500" y="391" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Technical indicators, financial ratios and macro variables</text>
+<path d="M500 410 V432 m-5 -7 l5 7 l5 -7" fill="none" stroke="#64748B" stroke-width="2"/>
+<rect x="120" y="432" width="760" height="72" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="500" y="460" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">04 / Chronological Dataset</text>
+<text x="500" y="485" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Five-day forward labels and purged temporal splits</text>
+<path d="M500 504 V526 m-5 -7 l5 7 l5 -7" fill="none" stroke="#64748B" stroke-width="2"/>
+<rect x="120" y="526" width="760" height="72" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="500" y="554" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">05 / Predictive Modeling</text>
+<text x="500" y="579" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Logistic regression, random forest, XGBoost and ensemble</text>
+<path d="M500 598 V620 m-5 -7 l5 7 l5 -7" fill="none" stroke="#64748B" stroke-width="2"/>
+<rect x="120" y="620" width="760" height="72" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="500" y="648" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">06 / Portfolio Simulation</text>
+<text x="500" y="673" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Staggered positions and transaction cost sensitivity</text>
+<path d="M500 692 V714 m-5 -7 l5 7 l5 -7" fill="none" stroke="#64748B" stroke-width="2"/>
+<rect x="120" y="714" width="760" height="72" rx="10" fill="#DBEAFE" stroke="#CBD5E1"/>
+<text x="500" y="742" font-family="Arial, sans-serif" font-size="20" fill="#0F172A" font-weight="bold" text-anchor="middle">07 / Research Evaluation</text>
+<text x="500" y="767" font-family="Arial, sans-serif" font-size="16" fill="#475569" font-weight="normal" text-anchor="middle">Accuracy, ROC-AUC, Brier score, NAV and risk metrics</text>
+<rect x="120" y="816" width="760" height="72" rx="10" fill="#0F172A" stroke="#CBD5E1"/>
+<text x="500" y="844" font-family="Arial, sans-serif" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Cross-cutting Verification</text>
+<text x="500" y="870" font-family="Arial, sans-serif" font-size="16" fill="#CBD5E1" font-weight="normal" text-anchor="middle">Automated unit tests and reproducibility checks</text>
+<text x="500" y="918" font-family="Arial, sans-serif" font-size="14" fill="#64748B" font-weight="normal" text-anchor="middle">Synthetic data only | Research and educational use</text>
+</svg>

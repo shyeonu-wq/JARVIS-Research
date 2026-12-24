@@ -1,0 +1,105 @@
+name: JARVIS Research CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  research-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    env:
+      MPLBACKEND: Agg
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+
+      - name: Verify package imports
+        run: |
+          python -c "import numpy, pandas, sklearn, xgboost, matplotlib"
+
+      - name: Run automated tests
+        run: |
+          python -B -m unittest discover -s tests -v
+
+      - name: Verify research reproducibility
+        run: |
+          python -B examples/check_reproducibility.py
+
+      - name: Generate visualizations
+        run: |
+          python -B examples/plot_results.py
+          python -B examples/plot_architecture.py
+
+      - name: Verify generated outputs
+        run: |
+          python -B - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import xml.etree.ElementTree as ET
+          import pandas as pd
+
+          root = Path("results/synthetic_demo")
+
+          expected = {
+              "synthetic_panel.csv": (5000, 21),
+              "panel_features.csv": (5000, 41),
+              "validation_predictions.csv": (975, 12),
+              "test_predictions.csv": (975, 12),
+              "model_metrics.csv": (12, 6),
+              "backtest_metrics.csv": (20, 7),
+              "equity_curves.csv": (4000, 7),
+              "risk_metrics.csv": (20, 8),
+              "price_review.csv": (0, 6),
+          }
+
+          for name, shape in expected.items():
+              d = pd.read_csv(root / name)
+              assert d.shape == shape, (name, d.shape, shape)
+
+          quality = pd.read_csv(root / "quality_by_year.csv")
+          assert quality["rows"].sum() == 5000
+          assert quality["core_ready"].sum() == 4705
+
+          assert len(list(root.glob("*.csv"))) == 10
+
+          assets = Path("assets")
+
+          images = [
+              "capital_exposure.png",
+              "cost_sensitivity.png",
+              "equity_curves.png",
+              "model_comparison.png",
+              "risk_comparison.png",
+          ]
+
+          for name in images:
+              with Image.open(assets / name) as im:
+                  assert im.width >= 1500
+                  assert im.height >= 800
+                  im.verify()
+
+          ET.parse(assets / "architecture.svg")
+
+          print("RESEARCH OUTPUT VALIDATION PASS")
+          PY
